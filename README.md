@@ -1,3 +1,17 @@
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.**
+>
+> The role has moved to the Ansible Collection **[kinglouie/ansible-collection-macos](https://github.com/kinglouie/ansible-collection-macos)**
+> as `kinglouie.macos.settings`, together with the `macos_pref` module for reading and writing macOS preferences
+> (including nested values). Its full history was preserved there.
+>
+> ```yaml
+> # requirements.yml
+> collections:
+>   - name: https://github.com/kinglouie/ansible-collection-macos.git
+>     type: git
+> ```
+
 # Ansible Role: macOS
 
 [![Build Status][travis-badge]][travis-link]
